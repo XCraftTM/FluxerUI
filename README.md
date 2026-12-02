@@ -2,7 +2,7 @@
 
 A React UI kit inspired by the look and feel of the [Fluxer](https://fluxer.app) chat app. It gives your React or Next.js site the same dark, clean chat-app style: themed components, a full chat layout, and a formatter that turns Fluxer message JSON into real-looking messages.
 
-> **Unofficial.** FluxerUI is an independent project. It is not made by, affiliated with or endorsed by Fluxer Platform AB. All code is written from scratch and released under the MIT licence; no Fluxer source code is included.
+> **Unofficial.** FluxerUI is an independent project. It is not made by, affiliated with or endorsed by Fluxer Platform AB. All code is written from scratch and released under the MIT licence; no Fluxer source code is included. Fluxer and the Fluxer logo are trademarks of Fluxer Platform AB; the docs site shows the official Fluxer symbol only when referring to Fluxer, as their [trademark policy](https://fluxer.com/trademark) allows.
 
 - **50+ components**: buttons, inputs, selects, sliders, switches, menus, modals, toasts, tooltips, avatars with presence, cards and more.
 - **Chat layout**: server rail, channel sidebar, channel header, message list, composer, member list and user panel.

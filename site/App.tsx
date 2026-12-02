@@ -23,6 +23,7 @@ import {
 import { ChatDemo } from '../playground/ChatDemo';
 import { DesignSystem } from '../playground/DesignSystem';
 import { FormatterPage } from '../playground/FormatterPage';
+import { FluxerSymbol, FluxerUILogo, TRADEMARK_NOTE } from './lib/Logo';
 import { href, useRoute } from './lib/router';
 import { ComponentPage } from './pages/ComponentPage';
 import { FormatterGuide } from './pages/FormatterGuide';
@@ -79,7 +80,11 @@ function SidebarFooter({ controls }: { controls: ReactNode }) {
   return (
     <>
       {compact ? <div className="site-drawer__controls">{controls}</div> : null}
-      <div className="site-sidebar-footer">v0.1.0 · MIT · Unofficial</div>
+      <div className="site-sidebar-footer">
+        v0.1.0 · MIT · Unofficial
+        <br />
+        {TRADEMARK_NOTE}
+      </div>
     </>
   );
 }
@@ -161,14 +166,14 @@ export function App() {
       ) : null}
       <ChannelCategory name="Links">
         <ChannelItem name="GitHub" icon={<ExternalLinkIcon />} href={GITHUB} target="_blank" rel="noreferrer" />
-        <ChannelItem name="Fluxer" icon={<ExternalLinkIcon />} href="https://fluxer.app" target="_blank" rel="noreferrer" />
+        <ChannelItem name="Fluxer (inspiration)" icon={<FluxerSymbol size={18} />} href="https://fluxer.com" target="_blank" rel="noreferrer" />
       </ChannelCategory>
     </ChannelSidebar>
   );
 
   const rail = (
     <ServerRail label="Sections">
-      <ServerRailItem name="FluxerUI home" variant="home" icon={<span className="site-logo">≈</span>} selected={route === '/' || route === ''} onClick={() => (window.location.hash = '/')} />
+      <ServerRailItem name="FluxerUI home" variant="home" icon={<FluxerUILogo size={48} />} className="site-logo-button" selected={route === '/' || route === ''} onClick={() => (window.location.hash = '/')} />
       <ServerRailSeparator />
       <ServerRailItem name="Guide" icon={<BookIcon />} selected={section === 'guide' && route !== '/' && route !== ''} onClick={() => (window.location.hash = '/getting-started')} />
       <ServerRailItem name="Components" icon={<GridIcon />} selected={section === 'components'} onClick={() => (window.location.hash = '/components/button')} />

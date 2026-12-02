@@ -49,7 +49,6 @@
 .site-table td { padding: 0.625rem 0.875rem; border-top: 1px solid var(--fx-border); vertical-align: top; color: var(--fx-text-normal); }
 
 .site-controls { display: flex; align-items: center; gap: 0.5rem; }
-.site-logo { font-size: 1.5rem; font-weight: 800; line-height: 1; }
 .site-sidebar-footer { padding: 0.75rem 1rem 1rem; font-size: 0.75rem; color: var(--fx-text-faint); }
 
 .site-demo { display: flex; flex-direction: column; height: 100%; }
@@ -64,3 +63,9 @@
   .site-page { padding: 1.25rem 1rem 4rem; }
   .fx-channel-header .fx-tabs__list--segmented .fx-tabs__tab { padding: 0 0.5rem; }
 }
+/* The logo tile already has its own shape and colour: don't add the rail button background. */
+.fx-rail__item .site-logo-button.fx-rail__button,
+.fx-rail__item:hover .site-logo-button.fx-rail__button { background: none; border-radius: 1rem; }
+.fx-rail__button.site-logo-button > svg { width: 100%; height: 100%; }
+.site-inline-brand { display: inline-flex; align-items: center; gap: 0.25rem; vertical-align: -0.2em; font-weight: 600; }
+.site-sidebar-footer { line-height: 1.5; }

@@ -1,6 +1,7 @@
 import { Button, Callout, Card, ExternalLinkIcon, Stack } from '@xcrafttm/fluxer-ui';
 import { CodeBlock } from '../lib/CodeBlock';
 import { Example } from '../lib/Example';
+import { FluxerSymbol, TRADEMARK_NOTE } from '../lib/Logo';
 import { href } from '../lib/router';
 
 const GITHUB = 'https://github.com/XCraftTM/FluxerUI';
@@ -46,8 +47,11 @@ export function Home() {
       <Example name="ChatLayout" title="A whole chat app in a few components" />
 
       <Callout type="note" title="Unofficial project">
-        FluxerUI is an independent, MIT-licensed project inspired by Fluxer&apos;s design. It is not made by, affiliated with or endorsed by Fluxer Platform AB,
-        and contains no Fluxer source code.
+        FluxerUI is an independent, MIT-licensed project inspired by the design of{' '}
+        <a className="site-inline-brand" href="https://fluxer.com" target="_blank" rel="noreferrer">
+          <FluxerSymbol size={16} /> Fluxer
+        </a>
+        . It is not made by, affiliated with or endorsed by Fluxer Platform AB, and contains no Fluxer source code. {TRADEMARK_NOTE}
       </Callout>
     </div>
   );
