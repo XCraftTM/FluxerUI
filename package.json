@@ -30,14 +30,15 @@
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
-    "./styles.css": "./dist/fluxer-ui.css"
+    "./styles.css": "./dist/fluxer-ui.css",
+    "./tailwind.css": "./dist/tailwind.css"
   },
   "files": [
     "dist"
   ],
   "scripts": {
     "dev": "vite --config playground/vite.config.ts",
-    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "build": "tsc --noEmit -p tsconfig.json && vite build && cp src/styles/tailwind.css dist/tailwind.css",
     "build:playground": "vite build --config playground/vite.config.ts",
     "typecheck": "tsc --noEmit -p tsconfig.json",
     "dev:proxy": "vite --config playground/vite.config.ts --base /absproxy/5173/",

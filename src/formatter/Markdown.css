@@ -118,3 +118,7 @@
 .fx-md__pre code { padding: 0; border: 0; background: none; color: inherit; font-size: inherit; }
 .fx-md__mention--self { background: color-mix(in srgb, var(--fx-status-idle) 22%, transparent); color: var(--fx-status-idle); }
 .fx-md__mention--self:hover { background: var(--fx-status-idle); color: #000; }
+/* Set list markers explicitly: CSS resets such as Tailwind's preflight remove them. */
+ul.fx-md__list { list-style: disc; }
+ul.fx-md__list ul.fx-md__list { list-style: circle; }
+ol.fx-md__list { list-style: decimal; }

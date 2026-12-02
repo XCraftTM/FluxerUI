@@ -69,6 +69,19 @@ export default function RootLayout({ children }: { children: React.ReactNode }) 
 
 The package ships with a `'use client'` directive, so you can use the components from Server Components without adding it yourself.
 
+### Tailwind CSS
+
+FluxerUI works alongside Tailwind (tested with v4 and v3). With Tailwind v4, import it into its own cascade layer so Tailwind classes can override component styles, and optionally add FluxerUI's colours to your Tailwind theme:
+
+```css
+@layer theme, base, fluxer-ui, components, utilities;
+@import "tailwindcss";
+@import "@xcrafttm/fluxer-ui/styles.css" layer(fluxer-ui);
+@import "@xcrafttm/fluxer-ui/tailwind.css"; /* bg-fx-elevated, text-fx-strong, rounded-fx-xl… */
+```
+
+See **[docs/tailwind.md](docs/tailwind.md)** for Tailwind v3 and the full class list.
+
 ## Theming in one minute
 
 ```tsx
@@ -124,6 +137,7 @@ See **[docs/formatter.md](docs/formatter.md)** for the message format, supported
 | [docs/theming.md](docs/theming.md) | Themes, accent colour, design tokens, CSS overrides |
 | [docs/components.md](docs/components.md) | Every component with its props and examples |
 | [docs/formatter.md](docs/formatter.md) | Message formatter: JSON format, Markdown, embeds, buttons, profiles |
+| [docs/tailwind.md](docs/tailwind.md) | Using FluxerUI in Tailwind CSS v4 and v3 apps |
 
 ## Development
 

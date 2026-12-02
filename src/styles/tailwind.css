@@ -1,0 +1,63 @@
+/*
+ * FluxerUI tokens as Tailwind CSS v4 theme values.
+ *
+ *   @import "tailwindcss";
+ *   @import "@xcrafttm/fluxer-ui/tailwind.css";
+ *
+ * Then use them like any Tailwind colour, radius or font:
+ *   <div class="bg-fx-elevated text-fx-strong border border-fx-border rounded-fx-xl font-fx">
+ *
+ * The values point at FluxerUI's CSS variables, so they follow the active
+ * theme (dark, coal, light) and the accent colour automatically. They only
+ * resolve inside a ThemeProvider (an element with the fx-root class).
+ */
+@theme inline {
+  /* Backgrounds */
+  --color-fx-base: var(--fx-bg-base);
+  --color-fx-sidebar: var(--fx-bg-sidebar);
+  --color-fx-raised: var(--fx-bg-sidebar-raised);
+  --color-fx-elevated: var(--fx-bg-elevated);
+  --color-fx-input: var(--fx-bg-input);
+  --color-fx-floating: var(--fx-bg-floating);
+  --color-fx-strong-bg: var(--fx-bg-strong);
+  --color-fx-hover: var(--fx-bg-hover);
+  --color-fx-selected: var(--fx-bg-selected);
+
+  /* Text */
+  --color-fx-strong: var(--fx-text-strong);
+  --color-fx-normal: var(--fx-text-normal);
+  --color-fx-muted: var(--fx-text-muted);
+  --color-fx-subtle: var(--fx-text-subtle);
+  --color-fx-faint: var(--fx-text-faint);
+  --color-fx-link: var(--fx-text-link);
+
+  /* Brand and status */
+  --color-fx-brand: var(--fx-brand);
+  --color-fx-brand-secondary: var(--fx-brand-secondary);
+  --color-fx-brand-light: var(--fx-brand-light);
+  --color-fx-brand-contrast: var(--fx-brand-contrast);
+  --color-fx-tint: var(--fx-brand-tint);
+  --color-fx-online: var(--fx-status-online);
+  --color-fx-idle: var(--fx-status-idle);
+  --color-fx-dnd: var(--fx-status-dnd);
+  --color-fx-offline: var(--fx-status-offline);
+  --color-fx-success: var(--fx-success);
+  --color-fx-danger: var(--fx-danger);
+  --color-fx-warning: var(--fx-warning);
+
+  /* Borders */
+  --color-fx-border: var(--fx-border);
+  --color-fx-border-strong: var(--fx-border-strong);
+
+  /* Shape and type */
+  --radius-fx-sm: var(--fx-radius-sm);
+  --radius-fx-md: var(--fx-radius-md);
+  --radius-fx-lg: var(--fx-radius-lg);
+  --radius-fx-xl: var(--fx-radius-xl);
+  --radius-fx-2xl: var(--fx-radius-2xl);
+  --font-fx: var(--fx-font-sans);
+  --font-fx-mono: var(--fx-font-mono);
+  --shadow-fx-sm: var(--fx-shadow-sm);
+  --shadow-fx-md: var(--fx-shadow-md);
+  --shadow-fx-lg: var(--fx-shadow-lg);
+}

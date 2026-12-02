@@ -29,6 +29,7 @@ import { ComponentPage } from './pages/ComponentPage';
 import { FormatterGuide } from './pages/FormatterGuide';
 import { GettingStarted } from './pages/GettingStarted';
 import { Home } from './pages/Home';
+import { Tailwind } from './pages/Tailwind';
 import { Theming } from './pages/Theming';
 import { componentDocs } from './registry';
 
@@ -41,6 +42,7 @@ const guidePages = [
   { path: '/', title: 'Introduction' },
   { path: '/getting-started', title: 'Getting started' },
   { path: '/theming', title: 'Theming' },
+  { path: '/tailwind', title: 'Tailwind CSS' },
   { path: '/formatter', title: 'Message formatter' },
 ];
 const demoPages = [
@@ -105,6 +107,7 @@ export function App() {
   if (route === '/' || route === '') page = <Home />;
   else if (route === '/getting-started') (page = <GettingStarted />), (title = 'Getting started');
   else if (route === '/theming') (page = <Theming />), (title = 'Theming');
+  else if (route === '/tailwind') (page = <Tailwind />), (title = 'Tailwind CSS');
   else if (route === '/formatter') (page = <FormatterGuide />), (title = 'Message formatter');
   else if (route === '/components' || route === '/components/') (page = <ComponentPage doc={componentDocs[0]} />), (title = componentDocs[0].name);
   else if (doc) (page = <ComponentPage doc={doc} />), (title = doc.name);
