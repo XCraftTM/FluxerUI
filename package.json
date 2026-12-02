@@ -1,0 +1,63 @@
+{
+  "name": "@xcrafttm/fluxer-ui",
+  "version": "0.1.0",
+  "description": "An unofficial React UI kit inspired by the look of the Fluxer chat app. Themeable components for React and Next.js.",
+  "license": "MIT",
+  "author": "XCraftTM",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/XCraftTM/FluxerUI.git"
+  },
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "chat",
+    "design-system",
+    "nextjs",
+    "fluxer"
+  ],
+  "type": "module",
+  "sideEffects": [
+    "**/*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./styles.css": "./dist/fluxer-ui.css"
+  },
+  "files": [
+    "dist"
+  ],
+  "scripts": {
+    "dev": "vite --config playground/vite.config.ts",
+    "build": "tsc --noEmit -p tsconfig.json && vite build",
+    "build:playground": "vite build --config playground/vite.config.ts",
+    "typecheck": "tsc --noEmit -p tsconfig.json",
+    "dev:proxy": "vite --config playground/vite.config.ts --base /absproxy/5173/",
+    "site:dev": "vite --config site/vite.config.ts",
+    "site:build": "vite build --config site/vite.config.ts"
+  },
+  "peerDependencies": {
+    "react": ">=18",
+    "react-dom": ">=18"
+  },
+  "devDependencies": {
+    "@fontsource/ibm-plex-mono": "^5.3.0",
+    "@fontsource/ibm-plex-sans": "^5.3.0",
+    "@types/react": "^19.3.3",
+    "@types/react-dom": "^19.3.0",
+    "@vitejs/plugin-react": "^6.3.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "typescript": "^6.0.3",
+    "vite": "^8.4.1",
+    "vite-plugin-dts": "^5.1.2"
+  }
+}

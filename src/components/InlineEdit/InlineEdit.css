@@ -1,0 +1,22 @@
+.fx-inline-edit {
+  display: inline-block;
+  max-width: 100%;
+  margin: -0.25rem -0.375rem;
+  padding: 0.25rem 0.375rem;
+  border: 1px solid transparent;
+  border-radius: var(--fx-radius-md);
+  background: none;
+  color: var(--fx-text-strong);
+  font-size: inherit;
+  font-weight: inherit;
+  text-align: left;
+  cursor: text;
+}
+.fx-inline-edit:hover:not(:disabled) { background: var(--fx-bg-hover); }
+.fx-inline-edit:disabled { cursor: default; }
+.fx-inline-edit--editing {
+  outline: none;
+  border-color: var(--fx-brand);
+  background: var(--fx-bg-input);
+}
+.fx-inline-edit__placeholder { color: var(--fx-text-ghost); }

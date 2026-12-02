@@ -1,0 +1,15 @@
+.fx-color-input { position: relative; padding-right: 0; overflow: hidden; }
+.fx-color-input__text { font-family: var(--fx-font-mono); text-transform: uppercase; }
+.fx-color-input__swatch {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  align-self: stretch;
+  width: 3rem;
+  margin-left: auto;
+  border: 0;
+  border-left: 1px solid var(--fx-border);
+  cursor: pointer;
+}
+.fx-color-input__swatch:disabled { cursor: not-allowed; }
+.fx-color-input__native { position: absolute; right: 0; bottom: 0; width: 3rem; height: 1px; opacity: 0; pointer-events: none; border: 0; padding: 0; }

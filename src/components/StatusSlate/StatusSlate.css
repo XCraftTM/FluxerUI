@@ -1,0 +1,26 @@
+.fx-slate {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: var(--fx-space-8) var(--fx-space-4);
+  text-align: center;
+}
+.fx-slate__icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  margin-bottom: var(--fx-space-4);
+  border-radius: var(--fx-radius-full);
+  background: var(--fx-text-muted);
+  color: var(--fx-bg-base);
+}
+.fx-slate__icon > svg { width: 1.5rem; height: 1.5rem; stroke-width: 2.5; }
+.fx-slate--danger .fx-slate__icon { background: var(--fx-danger); color: #fff; }
+.fx-slate--brand .fx-slate__icon { background: var(--fx-brand); color: #fff; }
+.fx-slate__title { margin: 0 0 var(--fx-space-3); font-size: var(--fx-text-lg); font-weight: var(--fx-weight-bold); color: var(--fx-text-strong); }
+.fx-slate__description { margin: 0; font-size: var(--fx-text-md); line-height: 1.5rem; color: var(--fx-text-muted); }
+.fx-slate__actions { display: flex; flex-wrap: wrap; justify-content: center; gap: var(--fx-space-3); margin-top: var(--fx-space-6); }

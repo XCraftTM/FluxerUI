@@ -1,0 +1,26 @@
+.fx-tooltip {
+  position: fixed;
+  z-index: 1100;
+  max-width: 16rem;
+  padding: 0.375rem 0.625rem;
+  border-radius: var(--fx-radius-lg);
+  background: var(--fx-bg-floating);
+  border: 1px solid var(--fx-border);
+  box-shadow: var(--fx-shadow-md);
+  color: var(--fx-text-strong);
+  font-size: var(--fx-text-sm);
+  font-weight: var(--fx-weight-medium);
+  line-height: 1.25rem;
+  pointer-events: none;
+  word-wrap: break-word;
+  animation: fx-tooltip-in var(--fx-duration) var(--fx-ease);
+}
+.fx-tooltip--lg {
+  padding: 0.5rem 0.75rem;
+  font-size: var(--fx-text-md);
+  font-weight: var(--fx-weight-semibold);
+}
+@keyframes fx-tooltip-in {
+  from { opacity: 0; transform: scale(0.96); }
+  to { opacity: 1; transform: scale(1); }
+}

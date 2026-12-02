@@ -1,0 +1,79 @@
+.fx-modal__backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 1000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: var(--fx-space-4);
+  background: var(--fx-bg-overlay);
+  animation: fx-fade-in var(--fx-duration) var(--fx-ease);
+}
+.fx-modal {
+  display: flex;
+  flex-direction: column;
+  width: 100%;
+  max-height: min(48rem, calc(100vh - 2rem));
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-2xl);
+  background: var(--fx-bg-sidebar);
+  box-shadow: var(--fx-shadow-lg);
+  outline: none;
+  overflow: hidden;
+  animation: fx-modal-in var(--fx-duration-slow) var(--fx-ease);
+}
+.fx-modal--sm { max-width: 27.5rem; }
+.fx-modal--md { max-width: 35rem; }
+.fx-modal--lg { max-width: 50rem; }
+
+.fx-modal__header {
+  display: flex;
+  align-items: flex-start;
+  gap: var(--fx-space-4);
+  padding: var(--fx-space-5) var(--fx-space-5) var(--fx-space-3);
+}
+.fx-modal__heading { flex: 1; min-width: 0; }
+.fx-modal__title {
+  margin: 0;
+  font-size: var(--fx-text-xl);
+  font-weight: var(--fx-weight-bold);
+  line-height: 1.5rem;
+  color: var(--fx-text-strong);
+}
+.fx-modal__description {
+  margin: var(--fx-space-1) 0 0;
+  font-size: var(--fx-text-sm);
+  color: var(--fx-text-faint);
+}
+.fx-modal__close {
+  display: inline-flex;
+  flex-shrink: 0;
+  margin: -0.25rem -0.25rem 0 0;
+  padding: 0.25rem;
+  border: 0;
+  border-radius: var(--fx-radius-md);
+  background: none;
+  color: var(--fx-text-faint);
+  cursor: pointer;
+}
+.fx-modal__close:hover { color: var(--fx-text-strong); background: var(--fx-bg-hover); }
+.fx-modal__body {
+  flex: 1;
+  padding: var(--fx-space-2) var(--fx-space-5) var(--fx-space-5);
+  font-size: var(--fx-text-sm);
+  color: var(--fx-text-normal);
+}
+.fx-modal__footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--fx-space-2);
+  padding: var(--fx-space-4) var(--fx-space-5);
+  background: var(--fx-bg-elevated);
+  border-top: 1px solid var(--fx-border);
+}
+
+@keyframes fx-fade-in { from { opacity: 0; } to { opacity: 1; } }
+@keyframes fx-modal-in {
+  from { opacity: 0; transform: scale(0.95); }
+  to { opacity: 1; transform: none; }
+}

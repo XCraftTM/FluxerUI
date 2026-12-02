@@ -1,0 +1,13 @@
+.fx-popover {
+  position: fixed;
+  z-index: 1040;
+  max-width: calc(100vw - 1rem);
+  max-height: calc(100vh - 1rem);
+  overflow: auto;
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-xl);
+  background: var(--fx-bg-floating);
+  box-shadow: var(--fx-shadow-lg);
+  outline: none;
+  animation: fx-menu-in var(--fx-duration) var(--fx-ease);
+}

@@ -1,0 +1,46 @@
+.fx-switch {
+  position: relative;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--fx-space-4);
+  cursor: pointer;
+}
+.fx-switch--disabled { cursor: not-allowed; opacity: 0.5; }
+.fx-switch__text { display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
+.fx-switch__label { font-size: var(--fx-text-md); font-weight: var(--fx-weight-medium); color: var(--fx-text-strong); }
+.fx-switch__description { font-size: var(--fx-text-sm); color: var(--fx-text-faint); }
+
+.fx-switch__input {
+  position: absolute;
+  opacity: 0;
+  width: 1px;
+  height: 1px;
+  pointer-events: none;
+}
+.fx-switch__track {
+  position: relative;
+  flex-shrink: 0;
+  width: 2.5rem;
+  height: 1.5rem;
+  border-radius: var(--fx-radius-full);
+  background: var(--fx-bg-strongest);
+  transition: background-color var(--fx-duration) var(--fx-ease);
+}
+.fx-switch__thumb {
+  position: absolute;
+  top: 0.1875rem;
+  left: 0.1875rem;
+  width: 1.125rem;
+  height: 1.125rem;
+  border-radius: var(--fx-radius-full);
+  background: #fff;
+  box-shadow: var(--fx-shadow-sm);
+  transition: transform var(--fx-duration) var(--fx-ease);
+}
+.fx-switch__input:checked + .fx-switch__track { background: var(--fx-brand); }
+.fx-switch__input:checked + .fx-switch__track .fx-switch__thumb { transform: translateX(1rem); }
+.fx-switch__input:focus-visible + .fx-switch__track {
+  outline: 2px solid var(--fx-brand);
+  outline-offset: 2px;
+}

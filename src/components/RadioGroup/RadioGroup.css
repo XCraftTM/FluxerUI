@@ -1,0 +1,43 @@
+.fx-radio-group {
+  display: flex;
+  flex-direction: column;
+  gap: var(--fx-space-3);
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.fx-radio-group--horizontal { flex-direction: row; flex-wrap: wrap; gap: var(--fx-space-4); }
+.fx-radio-group__legend { margin-bottom: var(--fx-space-2); padding: 0; font-size: var(--fx-text-sm); font-weight: var(--fx-weight-semibold); color: var(--fx-text-strong); }
+.fx-radio { position: relative; display: flex; align-items: flex-start; gap: var(--fx-space-3); cursor: pointer; }
+.fx-radio--disabled { opacity: 0.5; cursor: not-allowed; }
+.fx-radio__input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.fx-radio__circle {
+  flex-shrink: 0;
+  width: 1.25rem;
+  height: 1.25rem;
+  margin-top: 0.0625rem;
+  border-radius: var(--fx-radius-full);
+  background: var(--fx-bg-strongest);
+  transition: background-color var(--fx-duration) var(--fx-ease), box-shadow var(--fx-duration) var(--fx-ease);
+}
+.fx-radio:hover:not(.fx-radio--disabled) .fx-radio__circle { box-shadow: inset 0 0 0 2px var(--fx-text-ghost); }
+.fx-radio__input:checked + .fx-radio__circle,
+.fx-radio:hover .fx-radio__input:checked + .fx-radio__circle {
+  background: #fff;
+  box-shadow: inset 0 0 0 0.3125rem var(--fx-brand);
+}
+.fx-radio__input:focus-visible + .fx-radio__circle { outline: 2px solid var(--fx-brand); outline-offset: 2px; }
+.fx-radio__text { display: flex; flex-direction: column; gap: 0.125rem; min-width: 0; }
+.fx-radio__label { font-size: var(--fx-text-sm); font-weight: var(--fx-weight-semibold); line-height: 1.375rem; color: var(--fx-text-strong); }
+.fx-radio__description { font-size: var(--fx-text-sm); color: var(--fx-text-subtle); }
+
+.fx-radio-group--cards { gap: var(--fx-space-2); }
+.fx-radio-group--cards .fx-radio {
+  padding: var(--fx-space-3);
+  border: 1px solid var(--fx-border);
+  border-radius: var(--fx-radius-lg);
+  background: var(--fx-bg-elevated);
+}
+.fx-radio-group--cards .fx-radio:hover:not(.fx-radio--disabled) { background: var(--fx-bg-strong); }
+.fx-radio-group--cards .fx-radio--checked { border-color: var(--fx-brand); background: color-mix(in srgb, var(--fx-brand) 10%, var(--fx-bg-elevated)); }
