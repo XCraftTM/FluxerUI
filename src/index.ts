@@ -1,4 +1,3 @@
-import './styles/index.css';
 
 // Theme
 export { ThemeProvider, useTheme, useAccent, useThemeVars, themeStyle, readableTextOn } from './theme/ThemeProvider';
